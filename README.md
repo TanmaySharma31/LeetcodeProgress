@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0042-trapping-rain-water) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0088-merge-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0410-split-array-largest-sum](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0410-split-array-largest-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0128-longest-consecutive-sequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0904-fruit-into-baskets) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -198,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0042-trapping-rain-water) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/TanmaySharma31/LeetcodeProgress/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
